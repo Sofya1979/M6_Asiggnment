@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Employee</title>
+</head>
+    <style>
+        h1              {margin-bottom: 30px;}
+        label           {font-weight: bold;}
+        input, select   {margin-bottom: 10px;}       
+ input[type="submit"] {color: white; /* Text color */
+                         background: #007bff; /* Background color */
+                         border: none;
+                         padding: 1rem 1.5rem;
+                         margin-bottom: 1rem;} /* Indents inside the button */ 
+  input[type="reset"]  {color: #fff; /* Text color */
+                         background: #7bb000; /* Background color */
+                         border: none;
+                         padding: 1rem 1.5rem; /* Margins around text */
+                         margin-bottom: 1rem; /* Bottom indent */ }
+        form            {width: 30%; padding: 20px; border: medium solid rgb(217, 15, 36);}
+    </style>
+</head>
+<body class="m-4">
+<body>
+    <h1>Employee Management System</h1>
+  <form id="empForm">
+  <label for="ID">8-Digit Employee ID:</label> <br>
+  <input type="text" id="ID" name="ID" required maxlength = 8><br>       
+  <label for ="fullName">Full Name:</label> <br>
+  <input type="text" id ="name" name="Name"required><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="Email" required><br>
+  <label for="ext">4-Digit Extension</label><br>
+  <input type="text" id="ext" name="Extension" required maxlength = 4><br>        
+  <label for="department">Department:</label><br>
+  <select name="Department" id ="department" required><br>
+    <option value="">Select a department</option><br>
+    <option>Engeneering</option>
+    <option> Administrative</option>
+    <option>Executive</option>
+    <option>Marketing</option>
+    <option>Quality Assurance</option>
+    <option>Sales</option>
+  </select><br>
+<input type = "submit" value="Add Employee">
+<input type= "reset" id = "reset" value="Reset">
+</form>
+<script src="js/script.js"></script>
+</body>
+</html>
